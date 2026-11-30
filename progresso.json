@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T19:05:08.632Z",
+ "atualizado": "2026-11-30T19:08:38.928Z",
  "demandas": [
   {
    "num": "0",
@@ -51,7 +51,7 @@
    "icon": "🍎",
    "title": "Ligar para a Apple e verificar o status da conta",
    "summary": "Confirmar se a conta Apple Developer está ativa, sem pendências e pronta para publicar.",
-   "status": "todo",
+   "status": "doing",
    "priority": "Alta",
    "area": "Contas",
    "owner": "",
@@ -59,11 +59,11 @@
    "tasks": [
     {
      "text": "Juntar Apple ID, Team ID, CNPJ e número D-U-N-S",
-     "done": false
+     "done": true
     },
     {
      "text": "Abrir contato em developer.apple.com/contact e pedir ligação",
-     "done": false
+     "done": true
     },
     {
      "text": "Verificar status e data de renovação da assinatura (anual)",
