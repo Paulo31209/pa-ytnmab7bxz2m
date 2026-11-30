@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T19:11:00.847Z",
+ "atualizado": "2026-11-30T23:23:20.977Z",
  "demandas": [
   {
    "num": "0",
@@ -344,52 +344,52 @@
    "num": "7",
    "icon": "⚙️",
    "title": "CI num runner próprio",
-   "summary": "Os minutos do GitHub Actions acabaram e o CI parou em 15/11. Montar uma máquina só para o CI, com 4 runners próprios.",
-   "status": "todo",
+   "summary": "O CI saiu das máquinas do GitHub para 5 runners próprios em 2 máquinas. O resultado do quality de um PR caiu de ~22 min para 2 a 6 min, e a fila acabou.",
+   "status": "done",
    "priority": "Crítica",
    "area": "CI / DevOps",
    "owner": "",
    "due": "2026-11-30",
    "tasks": [
     {
-     "text": "Separar a máquina só do CI (ci-aive: 16 núcleos, 64 GB, NVMe) e instalar o Ubuntu Server 24.04",
-     "done": false
+     "text": "Tirar o CI dos runners do GitHub (bloqueados por cobrança) e ligar o runner próprio",
+     "done": true
     },
     {
-     "text": "BIOS: ligar sozinha depois de faltar luz e sem suspensão; rede por cabo e nobreak",
-     "done": false
+     "text": "Quality em vários runners; a stack só nos runners aive-stack (#2019)",
+     "done": true
     },
     {
-     "text": "Instalar pacotes, Postgres 16 com pgvector (serviço desligado), Docker e swap fixo de 8 GB",
-     "done": false
+     "text": "Quality mais rápido: cache fixo do tsc e do ESLint, build junto dos checks e PR sem o Nitro (#2024)",
+     "done": true
     },
     {
-     "text": "Criar o usuário runner (sudo sem senha, grupo docker) e as bibliotecas do Chromium para o E2E",
-     "done": false
+     "text": "Stack local em vagas (STACK_SLOT): várias stacks por máquina, com portas e pastas próprias (#2065)",
+     "done": true
     },
     {
-     "text": "Pegar o token em Settings › Actions › Runners (precisa de admin do repositório)",
-     "done": false
+     "text": "Segunda máquina (ATENA CI) dedicada ao CI, com 2 runners",
+     "done": true
     },
     {
-     "text": "Registrar o runner ci-aive-stack (integração e E2E)",
-     "done": false
+     "text": "3 runners na máquina reserva, com vigia que liga a reserva sozinho quando há fila",
+     "done": true
     },
     {
-     "text": "Registrar os runners ci-aive-q1, q2 e q3 (só o quality)",
-     "done": false
+     "text": "Teto de memória do build: 12 GB e pela RAM de cada máquina (#2055 e #2056)",
+     "done": true
     },
     {
-     "text": "Conferir os 4 runners Idle e a variável CI_RUNNER = proprio",
-     "done": false
+     "text": "Integração voltou a passar: Postgres respondia em português por causa do idioma da máquina",
+     "done": true
     },
     {
-     "text": "Rodar o CI completo na main e conferir em qual runner cada job rodou",
-     "done": false
+     "text": "Disco da ATENA CI de 98% liberado, com rotação de log do Docker",
+     "done": true
     },
     {
-     "text": "Depois do CI verde: tirar o runner antigo (ci-aive-1) da máquina de produção",
-     "done": false
+     "text": "App do E2E das vagas extras em outra porta, sem conflito com a produção",
+     "done": true
     }
    ]
   },
