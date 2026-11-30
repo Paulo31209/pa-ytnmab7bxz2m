@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T19:08:38.928Z",
+ "atualizado": "2026-11-30T19:08:57.357Z",
  "demandas": [
   {
    "num": "0",
@@ -67,7 +67,7 @@
     },
     {
      "text": "Verificar status e data de renovação da assinatura (anual)",
-     "done": false
+     "done": true
     },
     {
      "text": "Conferir Agreements, Tax and Banking (aceitar contratos pendentes)",
