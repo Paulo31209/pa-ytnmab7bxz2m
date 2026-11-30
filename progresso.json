@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-27T21:49:31.425Z",
+ "atualizado": "2026-11-30T19:05:08.632Z",
  "demandas": [
   {
    "num": "0",
@@ -336,6 +336,59 @@
     },
     {
      "text": "Teste piloto com usuários reais e medir qualidade × custo",
+     "done": false
+    }
+   ]
+  },
+  {
+   "num": "7",
+   "icon": "⚙️",
+   "title": "CI num runner próprio",
+   "summary": "Os minutos do GitHub Actions acabaram e o CI parou em 15/11. Montar uma máquina só para o CI, com 4 runners próprios.",
+   "status": "todo",
+   "priority": "Crítica",
+   "area": "CI / DevOps",
+   "owner": "",
+   "due": "2026-11-30",
+   "tasks": [
+    {
+     "text": "Separar a máquina só do CI (ci-aive: 16 núcleos, 64 GB, NVMe) e instalar o Ubuntu Server 24.04",
+     "done": false
+    },
+    {
+     "text": "BIOS: ligar sozinha depois de faltar luz e sem suspensão; rede por cabo e nobreak",
+     "done": false
+    },
+    {
+     "text": "Instalar pacotes, Postgres 16 com pgvector (serviço desligado), Docker e swap fixo de 8 GB",
+     "done": false
+    },
+    {
+     "text": "Criar o usuário runner (sudo sem senha, grupo docker) e as bibliotecas do Chromium para o E2E",
+     "done": false
+    },
+    {
+     "text": "Pegar o token em Settings › Actions › Runners (precisa de admin do repositório)",
+     "done": false
+    },
+    {
+     "text": "Registrar o runner ci-aive-stack (integração e E2E)",
+     "done": false
+    },
+    {
+     "text": "Registrar os runners ci-aive-q1, q2 e q3 (só o quality)",
+     "done": false
+    },
+    {
+     "text": "Conferir os 4 runners Idle e a variável CI_RUNNER = proprio",
+     "done": false
+    },
+    {
+     "text": "Rodar o CI completo na main e conferir em qual runner cada job rodou",
+     "done": false
+    },
+    {
+     "text": "Depois do CI verde: tirar o runner antigo (ci-aive-1) da máquina de produção",
      "done": false
     }
    ]
