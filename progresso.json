@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T19:08:57.357Z",
+ "atualizado": "2026-11-30T19:11:00.847Z",
  "demandas": [
   {
    "num": "0",
@@ -186,7 +186,7 @@
    "icon": "📱",
    "title": "Lançar os apps IAVE e META na Google Play e na App Store",
    "summary": "Publicar os dois aplicativos nas duas lojas, com fichas, políticas e testes prontos.",
-   "status": "todo",
+   "status": "doing",
    "priority": "Alta",
    "area": "Aplicativos",
    "owner": "",
@@ -194,23 +194,23 @@
    "tasks": [
     {
      "text": "Confirmar contas ativas: Play Console (Organização) e Apple Developer",
-     "done": false
+     "done": true
     },
     {
      "text": "Publicar política de privacidade e página de exclusão de conta",
-     "done": false
+     "done": true
     },
     {
      "text": "Criar conta demo para os revisores das lojas",
-     "done": false
+     "done": true
     },
     {
      "text": "IAVE — gerar build Android (AAB) e iOS",
-     "done": false
+     "done": true
     },
     {
      "text": "IAVE — preparar ícone, screenshots e textos da loja",
-     "done": false
+     "done": true
     },
     {
      "text": "IAVE — teste fechado (Play) e TestFlight (Apple)",
