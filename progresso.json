@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T15:29:18.074Z",
+ "atualizado": "2026-12-01T21:38:18.750Z",
  "demandas": [
   {
    "num": "0",
@@ -422,23 +422,23 @@
     },
     {
      "text": "Criar grupos: Críticos, Avisos e Relatório diário",
-     "done": false
+     "done": true
     },
     {
      "text": "Mensagem de RESOLVIDO e escalonamento por ligação",
-     "done": false
+     "done": true
     },
     {
      "text": "Auto-recuperação: reinício automático de serviços e containers",
-     "done": false
+     "done": true
     },
     {
      "text": "Escrever runbook para cada alerta crítico",
-     "done": false
+     "done": true
     },
     {
      "text": "Teste: derrubar um serviço e conferir o alerta em menos de 2 min",
-     "done": false
+     "done": true
     }
    ]
   }
