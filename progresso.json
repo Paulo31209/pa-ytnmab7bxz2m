@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T23:23:20.977Z",
+ "atualizado": "2026-12-01T15:28:46.550Z",
  "demandas": [
   {
    "num": "0",
@@ -398,7 +398,7 @@
    "icon": "🚨",
    "title": "Automação de contingência, alarmes e alertas no WhatsApp",
    "summary": "Monitorar servidores e serviços, corrigir sozinho o que der e avisar nos grupos de WhatsApp.",
-   "status": "todo",
+   "status": "doing",
    "priority": "Crítica",
    "area": "Monitoramento",
    "owner": "",
@@ -406,19 +406,19 @@
    "tasks": [
     {
      "text": "Instalar o Uptime Kuma numa máquina FORA da infraestrutura monitorada",
-     "done": false
+     "done": true
     },
     {
      "text": "Cadastrar checagens de sites, APIs, live e portas",
-     "done": false
+     "done": true
     },
     {
      "text": "Instalar Netdata ou Prometheus para CPU, RAM e disco",
-     "done": false
+     "done": true
     },
     {
      "text": "Configurar gateway de WhatsApp com chip dedicado",
-     "done": false
+     "done": true
     },
     {
      "text": "Criar grupos: Críticos, Avisos e Relatório diário",
