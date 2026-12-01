@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T15:28:46.550Z",
+ "atualizado": "2026-12-01T15:29:18.074Z",
  "demandas": [
   {
    "num": "0",
@@ -288,7 +288,7 @@
    "icon": "🤖",
    "title": "Adicionar modelos de IA: chat, transcrição, voz e assistente",
    "summary": "Colocar IA nos apps e serviços: chat inteligente, transcrição e legendas, voz (fala ↔ texto) e um assistente que executa tarefas.",
-   "status": "todo",
+   "status": "doing",
    "priority": "Média",
    "area": "Inteligência Artificial",
    "owner": "",
@@ -296,27 +296,27 @@
    "tasks": [
     {
      "text": "Definir os casos de uso e a prioridade de cada um (chat, transcrição, voz, assistente)",
-     "done": false
+     "done": true
     },
     {
      "text": "Criar as contas e chaves de API e guardar no cofre de senhas",
-     "done": false
+     "done": true
     },
     {
      "text": "Montar o “gateway de IA” no servidor (as chaves NUNCA ficam dentro do app)",
-     "done": false
+     "done": true
     },
     {
      "text": "Chat: integrar o modelo de linguagem com resposta em tempo real (streaming)",
-     "done": false
+     "done": true
     },
     {
      "text": "Transcrição: legendas automáticas da live e transcrição de áudios/vídeos",
-     "done": false
+     "done": true
     },
     {
      "text": "Voz: texto → fala (TTS) e fala → texto no app",
-     "done": false
+     "done": true
     },
     {
      "text": "Assistente: base de conhecimento (FAQ/documentos) + ações (ferramentas)",
