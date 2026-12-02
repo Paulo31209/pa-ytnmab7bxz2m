@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T21:38:18.750Z",
+ "atualizado": "2026-12-02T23:04:49.696Z",
  "demandas": [
   {
    "num": "0",
@@ -92,7 +92,7 @@
    "icon": "🗂️",
    "title": "Levantamento de tudo que tem nos servidores",
    "summary": "Inventário completo: máquinas, serviços, portas, domínios, SSL, backups, custos e acessos.",
-   "status": "todo",
+   "status": "doing",
    "priority": "Crítica",
    "area": "Infraestrutura",
    "owner": "",
@@ -100,35 +100,35 @@
    "tasks": [
     {
      "text": "Listar todas as máquinas (cloud, VPS e servidor local)",
-     "done": false
+     "done": true
     },
     {
      "text": "Coletar hardware, sistema, IP e forma de acesso de cada uma",
-     "done": false
+     "done": true
     },
     {
      "text": "Mapear serviços, portas e containers rodando",
-     "done": false
+     "done": true
     },
     {
      "text": "Mapear domínios, onde está o DNS e validade dos certificados SSL",
-     "done": false
+     "done": true
     },
     {
      "text": "Mapear backups (onde ficam, frequência, último teste de restauração)",
-     "done": false
+     "done": true
     },
     {
      "text": "Mapear custos mensais e vencimento dos contratos",
-     "done": false
+     "done": true
     },
     {
      "text": "Guardar as credenciais num cofre de senhas (Bitwarden/Vaultwarden)",
-     "done": false
+     "done": true
     },
     {
      "text": "Desenhar o diagrama da arquitetura atual",
-     "done": false
+     "done": true
     }
    ]
   },
