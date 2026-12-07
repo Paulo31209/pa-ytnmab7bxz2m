@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T16:25:35.807Z",
+ "atualizado": "2026-12-07T16:25:53.336Z",
  "demandas": [
   {
    "num": "0",
@@ -173,7 +173,7 @@
     },
     {
      "text": "Teste: derrubar o servidor principal durante uma live de teste",
-     "done": false
+     "done": true
     },
     {
      "text": "Teste: cortar a internet do espectador por 1 min e voltar",
