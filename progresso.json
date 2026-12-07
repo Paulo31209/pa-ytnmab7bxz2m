@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T16:24:33.508Z",
+ "atualizado": "2026-12-07T16:25:35.807Z",
  "demandas": [
   {
    "num": "0",
@@ -243,7 +243,7 @@
    "icon": "🛡️",
    "title": "Plano de redundância: apps e domínio redundante em máquinas diferentes",
    "summary": "Se uma máquina, provedor ou domínio cair, outro assume sozinho e os apps continuam funcionando.",
-   "status": "doing",
+   "status": "done",
    "priority": "Alta",
    "area": "Infraestrutura",
    "owner": "",
