@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T16:25:53.336Z",
+ "atualizado": "2026-12-07T18:52:46.848Z",
  "demandas": [
   {
    "num": "0",
@@ -14,35 +14,35 @@
    "tasks": [
     {
      "text": "Medir o consumo de banda atual (pico durante uma live)",
-     "done": false
+     "done": true
     },
     {
      "text": "Calcular a banda necessária (bitrate × espectadores × margem de 40%)",
-     "done": false
+     "done": true
     },
     {
      "text": "Cotar link dedicado com pelo menos 3 operadoras",
-     "done": false
+     "done": true
     },
     {
      "text": "Exigir na proposta: SLA, bloco de IP fixo (/29) e IPv6",
-     "done": false
+     "done": true
     },
     {
      "text": "Conferir se roteador, switch e placas de rede suportam 10 GbE (SFP+)",
-     "done": false
+     "done": true
     },
     {
      "text": "Contratar 2º link de outra operadora (backup)",
-     "done": false
+     "done": true
     },
     {
      "text": "Configurar failover automático entre os dois links",
-     "done": false
+     "done": true
     },
     {
      "text": "Teste de aceite com iperf3 (upload e download por 24h)",
-     "done": false
+     "done": true
     }
    ]
   },
