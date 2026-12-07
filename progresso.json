@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T23:04:49.696Z",
+ "atualizado": "2026-12-07T16:24:33.508Z",
  "demandas": [
   {
    "num": "0",
@@ -243,7 +243,7 @@
    "icon": "🛡️",
    "title": "Plano de redundância: apps e domínio redundante em máquinas diferentes",
    "summary": "Se uma máquina, provedor ou domínio cair, outro assume sozinho e os apps continuam funcionando.",
-   "status": "todo",
+   "status": "doing",
    "priority": "Alta",
    "area": "Infraestrutura",
    "owner": "",
@@ -251,35 +251,35 @@
    "tasks": [
     {
      "text": "Definir metas: RTO (tempo para voltar) e RPO (perda máxima de dados)",
-     "done": false
+     "done": true
     },
     {
      "text": "Registrar domínio reserva em outro registrador",
-     "done": false
+     "done": true
     },
     {
      "text": "Ativar renovação automática e trava de transferência nos domínios",
-     "done": false
+     "done": true
     },
     {
      "text": "Subir 2ª máquina em provedor diferente com o mesmo deploy",
-     "done": false
+     "done": true
     },
     {
      "text": "DNS com health check e failover automático (TTL 60 s)",
-     "done": false
+     "done": true
     },
     {
      "text": "Replicação/backup do banco + teste de restauração",
-     "done": false
+     "done": true
     },
     {
      "text": "Apps: lista de endereços reserva via configuração remota",
-     "done": false
+     "done": true
     },
     {
      "text": "Escrever o runbook de failover e testar a cada 3 meses",
-     "done": false
+     "done": true
     }
    ]
   },
